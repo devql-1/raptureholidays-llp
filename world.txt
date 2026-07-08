@@ -1,0 +1,405 @@
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/27.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/27.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/28.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/28.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/29.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/29.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/30.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/30.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/31.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/31.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/32.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/32.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/33.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/33.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/34.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/34.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/35.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/35.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/36.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/36.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/37.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/37.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/38.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/38.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/39.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/39.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/40.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/40.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/41.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/41.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/42.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/42.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/43.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/43.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/44.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/44.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/45.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/45.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/46.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/46.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/47.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/47.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/48.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/48.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/49.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/49.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/50.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/50.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/51.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/51.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/52.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/52.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/53.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">World Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/53.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>

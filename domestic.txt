@@ -1,0 +1,390 @@
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/1.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/1.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/2.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/2.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/3.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/3.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/4.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/4.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/5.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/5.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/6.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/6.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/7.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/7.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/8.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/8.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/9.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/9.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/10.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/10.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/11.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/11.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/12.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/12.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/13.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/13.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/14.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/14.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/15.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/15.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/16.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/16.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/17.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/17.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/18.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/18.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/19.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/19.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/20.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/20.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/21.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/21.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/22.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/22.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/23.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/23.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/24.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/24.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/25.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/25.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="col-sm-6 col-md-6 col-lg-4 col-xl-2">
+  <div class="gallery-item h-100">
+    <img src="Gallery/26.jpeg" class="img-fluid w-100 h-100 rounded" alt="">
+    <div class="gallery-content">
+      <div class="gallery-info">
+        <h5 class="text-white text-uppercase mb-2">Domestic Tour</h5>
+      </div>
+    </div>
+    <div class="gallery-plus-icon">
+      <a href="Gallery/26.jpeg" data-fancybox="gallery">
+        <i class="fas fa-plus fa-2x text-white"></i>
+      </a>
+    </div>
+  </div>
+</div>
