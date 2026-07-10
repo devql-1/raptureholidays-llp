@@ -1,6 +1,43 @@
 (function ($) {
     "use strict";
 
+    // ---- Global AOS animation handler (runs on every page) ----
+    // Keeps content visible if AOS is unavailable, and enables scroll
+    // animations only once AOS is ready, so no page can have hidden content.
+    (function handleAOS() {
+        function startAOS() {
+            if (typeof AOS === 'undefined') {
+                return;
+            }
+            document.documentElement.classList.add('aos-ready');
+            // Avoid re-initializing if the page already ran AOS.init()
+            if (!document.querySelector('[data-aos].aos-init')) {
+                AOS.init({
+                    duration: 600,
+                    easing: 'ease-out-cubic',
+                    once: true,
+                    offset: 60,
+                    mirror: false
+                });
+            }
+        }
+
+        if (typeof AOS !== 'undefined') {
+            startAOS();
+        } else {
+            var s = document.createElement('script');
+            s.src = 'https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js';
+            s.crossOrigin = 'anonymous';
+            s.referrerPolicy = 'no-referrer';
+            s.onload = startAOS;
+            s.onerror = function () {
+                // Library failed to load: CSS fallback keeps content visible.
+                document.documentElement.classList.remove('aos-ready');
+            };
+            document.body.appendChild(s);
+        }
+    })();
+
     // Spinner
     var spinner = function () {
         setTimeout(function () {
@@ -239,6 +276,14 @@ $('.back-to-top').click(function () {
         $(this).css('transform', 'perspective(1000px) rotateX(' + -rotateX + 'deg) rotateY(' + rotateY + 'deg) scale(1.02)');
     }).on('mouseleave', function() {
         $(this).css('transform', 'perspective(1000px) rotateX(0) rotateY(0) scale(1)');
+    });
+
+    // Close mobile navbar when a nav link is clicked
+    $('.navbar-modern-sticky .navbar-nav .nav-link').on('click', function () {
+        var $collapse = $('#navbarCollapse');
+        if ($collapse.length && $collapse.hasClass('show')) {
+            bootstrap.Collapse.getInstance($collapse[0]).hide();
+        }
     });
 
 })(jQuery);
