@@ -1,0 +1,43 @@
+Photos on the package and activity cards
+All downloaded photos are CC0 or public domain: free for business use, no credit required.
+Licence as stated on each source page, checked 25 December 2026.
+
+pack-bali.webp       Public domain  https://commons.wikimedia.org/wiki/File:Gunung_Kawi_Rice_Terrace_Tampaksiring_1.jpg
+pack-thailand.webp   CC0            https://www.flickr.com/photos/88123769@N02/48047658306
+pack-vietnam.webp    CC0            https://www.flickr.com/photos/76319087@N08/33781533911
+pack-dubai.webp      CC0            https://commons.wikimedia.org/wiki/File:Dubai_skyline_unsplash.jpg
+pack-singapore.webp  CC0            https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore1.jpg
+pack-japan.webp      CC0            https://commons.wikimedia.org/wiki/File:Fuji_Kawaguchi_475.JPG
+pack-swiss.webp      Public domain  https://commons.wikimedia.org/wiki/File:Lauterbrunnen_valley_mid_summer.jpg
+pack-maldives.webp   Public domain  https://commons.wikimedia.org/wiki/File:Maldives_island_5.jpg
+pack-kashmir.webp    Your own photo, from the Gallery folder
+kashmir-shikara.webp, kashmir-valley.webp, thailand-temple.webp   Your own photos, from the Gallery folder
+kashmir-group.webp and Gallery/small/   Your own photos, from the Gallery folder
+
+Activity cards
+act-batur.webp        CC0            https://commons.wikimedia.org/wiki/File:Mount_Agung_Sunrise_(Unsplash).jpg
+act-surf.webp         Public domain  https://commons.wikimedia.org/wiki/File:ULUWATU_SURF_BALI.jpg
+act-kecak.webp        CC0            https://commons.wikimedia.org/wiki/File:Balikecak1.jpg
+act-safari.webp       Public domain  https://commons.wikimedia.org/wiki/File:Desert_safari.jpg
+act-dxbcity.webp      Public domain  https://commons.wikimedia.org/wiki/File:Dubai_Creek_from_an_abra_3.jpg
+act-dhow.webp         CC0            https://commons.wikimedia.org/wiki/File:Dubai_Marina_and_Sheikh_Zayed_Road_from_Saba_3_JLT_at_night.jpg
+act-uss.webp          CC0            https://commons.wikimedia.org/wiki/File:Front_Universal_Singapore.jpg
+act-gardens.webp      CC0            https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay_light_show_19_August_2023_30.jpg
+act-hawker.webp       CC0            https://commons.wikimedia.org/wiki/File:Lunch_time_at_Maxwell_Food_Centre.JPG
+act-phiphi.webp       CC0            https://www.rawpixel.com/image/6017224/photo-image-public-domain-blue-nature
+act-bkk.webp          Public domain  https://www.flickr.com/photos/187946018@N05/55175070283
+act-tuktuk.webp       CC0            https://commons.wikimedia.org/wiki/File:Tuk-tuk_and_busy_street_life_under_a_red_Chinese_gate_in_Chinatown,_Bangkok.jpg
+act-disney.webp       Public domain  https://commons.wikimedia.org/wiki/File:Tokyo_Disneylands_cinderella_castle.jpg
+act-tea.webp          CC0            https://commons.wikimedia.org/wiki/File:Wagashi_and_matcha_by_Noriko_Jazayeri_2025-05-18.jpg
+act-osaka.webp        CC0            https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru.jpg
+act-paraglide.webp    CC0            https://commons.wikimedia.org/wiki/File:Paragliding_in_the_Alps_(Unsplash).jpg
+act-lucerne.webp      Public domain  https://commons.wikimedia.org/wiki/File:Luzern_steam_boat.jpg
+act-leuk.webp         Public domain  https://commons.wikimedia.org/wiki/File:Leukerbad_-_Vista_del_villaggio.JPG
+act-reef.webp         Public domain  https://commons.wikimedia.org/wiki/File:Maldives_island_6.jpg
+act-overspa.webp      CC0            https://commons.wikimedia.org/wiki/File:Sunset_over_boat_jetty_on_Maldivian_island_of_Kanuhura.jpg
+act-yoga.webp         CC0            https://commons.wikimedia.org/wiki/File:Oceanside_yoga_(Unsplash).jpg
+act-bana.webp         CC0            https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg
+act-hoian.webp        CC0            https://commons.wikimedia.org/wiki/File:LANTERNS_OF_HOI_AN_02.jpg
+act-halong.webp       CC0            https://www.flickr.com/photos/76319087@N08/33067913944
+
+founder.webp          Own photo      Profile photo of https://www.youtube.com/@travel-life_with_alok (cropped)
